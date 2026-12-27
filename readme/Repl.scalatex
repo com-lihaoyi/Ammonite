@@ -161,7 +161,7 @@
       @hl.ref(advancedTests, Seq("""test("pprint")""", "@"), "\"\"\"")
 
       @p
-        Ammonite-REPL uses @lnk("PPrint", "https://lihaoyi.github.io/upickle-pprint/pprint/") to display its output by default. That means that everything is nicely formatted to fit within the width of the terminal, and is copy-paste-able!
+        Ammonite-REPL uses @lnk("PPrint", "https://com-lihaoyi.github.io/PPrint/") to display its output by default. That means that everything is nicely formatted to fit within the width of the terminal, and is copy-paste-able!
 
       @p
         By default, Ammonite @sect.ref("Configurable Truncation", "truncates")
